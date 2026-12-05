@@ -1,12 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 10" width="100%" role="presentation">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="24" viewBox="0 0 900 24" role="presentation">
   <defs>
-    <linearGradient id="beam" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0" />
-      <stop offset="50%" stop-color="#E6C767" stop-opacity="0.95" />
-      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0" />
+    <linearGradient id="dBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#22D3EE" stop-opacity="1"/>
+      <stop offset="65%" stop-color="#8B5CF6" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
     </linearGradient>
-    <style>.slide{animation:s 4.6s ease-in-out infinite}@keyframes s{0%{transform:translateX(-220px)}100%{transform:translateX(920px)}}</style>
+    <linearGradient id="dMetal" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#18181B"/><stop offset="50%" stop-color="#C0C0C0"/><stop offset="100%" stop-color="#18181B"/>
+    </linearGradient>
   </defs>
-  <rect x="0" y="4.5" width="900" height="1" fill="#26262E" />
-  <rect class="slide" x="0" y="4" width="200" height="2" rx="1" fill="url(#beam)" />
+  <rect x="0" y="11.5" width="900" height="1" fill="url(#dMetal)" opacity="0.55"/>
+  <rect x="-240" y="11" width="240" height="2" rx="1" fill="url(#dBeam)">
+    <animate attributeName="x" from="-240" to="920" dur="3.6s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="404" y="3" width="92" height="18" rx="4" fill="#09090B" stroke="#27272A" stroke-width="1"/>
+  <text x="450" y="15.5" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10" font-weight="700" fill="#C0C0C0" letter-spacing="2.5">◆ NVX ◆</text>
 </svg>
