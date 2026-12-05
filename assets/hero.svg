@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 230" width="100%" role="img" aria-label="Marcus Vinícius Neves — Engenharia de Software e NVX">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#09090B"/><stop offset="55%" stop-color="#0E0F14"/><stop offset="100%" stop-color="#0A0A0C"/></linearGradient>
+    <radialGradient id="goldGlow" cx="88%" cy="15%" r="48%"><stop offset="0%" stop-color="#D4AF37" stop-opacity="0.22"/><stop offset="100%" stop-color="#D4AF37" stop-opacity="0"/></radialGradient>
+    <radialGradient id="cyanGlow" cx="12%" cy="95%" r="45%"><stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14"/><stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/></radialGradient>
+    <linearGradient id="goldLine" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#D4AF37" stop-opacity="0"/><stop offset="50%" stop-color="#F5D061" stop-opacity="1"/><stop offset="100%" stop-color="#D4AF37" stop-opacity="0"/></linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FAFAFA"/><stop offset="72%" stop-color="#F4F4F6"/><stop offset="100%" stop-color="#E6C767"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M 32 0 L 0 0 0 32" fill="none" stroke="#26262E" stroke-width="0.6"/></pattern>
+    <clipPath id="cardClip"><rect x="1" y="1" width="898" height="228" rx="12"/></clipPath>
+    <style>.sans{font-family:'Segoe UI',-apple-system,sans-serif}.mono{font-family:'JetBrains Mono',monospace}.pulse{animation:p 2.2s ease-in-out infinite;transform-origin:48px 43px}.scan{animation:sc 5.5s linear infinite}.blink{animation:bl 1.1s steps(2,start) infinite}@keyframes p{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.82)}}@keyframes sc{0%{transform:translateX(-320px)}100%{transform:translateX(920px)}}@keyframes bl{0%,49%{opacity:1}50%,100%{opacity:0}}</style>
+  </defs>
+  <g clip-path="url(#cardClip)">
+    <rect width="900" height="230" fill="url(#bgGrad)"/><rect width="900" height="230" fill="url(#grid)" opacity="0.45"/><rect width="900" height="230" fill="url(#goldGlow)"/><rect width="900" height="230" fill="url(#cyanGlow)"/>
+    <rect x="0" y="0" width="900" height="2" fill="#26262E"/><rect class="scan" x="0" y="0" width="260" height="2.5" fill="url(#goldLine)"/>
+    <g opacity="0.16" transform="translate(730,38)"><polygon points="70,0 130,35 130,105 70,140 10,105 10,35" fill="none" stroke="#D4AF37" stroke-width="1.2"/><polygon points="70,18 114,44 114,96 70,122 26,96 26,44" fill="none" stroke="#38BDF8" stroke-width="0.9"/><text x="70" y="77" text-anchor="middle" class="mono" font-size="22" font-weight="700" fill="#D4AF37" letter-spacing="3">NVX</text></g>
+    <rect x="34" y="28" width="292" height="30" rx="6" fill="#111217" stroke="#26262E"/><circle cx="48" cy="43" r="4.2" fill="#10B981" class="pulse"/><text x="61" y="47" class="mono" font-size="11" font-weight="600" fill="#D4D4D8" letter-spacing="0.8">ONLINE · ABERTO A ESTÁGIO EM TI</text>
+    <rect x="742" y="28" width="124" height="30" rx="6" fill="#17140C" stroke="#D4AF37" stroke-opacity="0.45"/><text x="804" y="47" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#E6C767" letter-spacing="1.2">NVX · BSB/DF</text>
+    <text x="34" y="114" class="sans" font-size="38" font-weight="800" fill="url(#titleGrad)" letter-spacing="-0.6">MARCUS VINÍCIUS NEVES</text>
+    <text x="34" y="144" class="sans" font-size="15.5" fill="#A1A1AA">Engenharia de Software @ UNICEPLAC  ·  Desenvolvimento Web, SaaS, Cloud, Redes & Segurança</text>
+    <line x1="34" y1="168" x2="866" y2="168" stroke="#26262E"/>
+    <g transform="translate(34,184)">
+      <rect x="0" y="0" width="182" height="26" rx="5" fill="#13141A" stroke="#26262E"/><text x="12" y="17" class="mono" font-size="11" fill="#10B981" font-weight="700">29+</text><text x="40" y="17" class="mono" font-size="11" fill="#A1A1AA">APPS EM PRODUÇÃO</text>
+      <rect x="194" y="0" width="188" height="26" rx="5" fill="#13141A" stroke="#26262E"/><text x="206" y="17" class="mono" font-size="11" fill="#D4AF37" font-weight="700">NVX</text><text x="236" y="17" class="mono" font-size="11" fill="#A1A1AA">WEB · AUTO · LIVE</text>
+      <rect x="394" y="0" width="214" height="26" rx="5" fill="#13141A" stroke="#26262E"/><text x="406" y="17" class="mono" font-size="11" fill="#38BDF8" font-weight="700">STACK</text><text x="450" y="17" class="mono" font-size="11" fill="#A1A1AA">TS · REACT · JAVA · SQL</text>
+      <text x="830" y="17" text-anchor="end" class="mono" font-size="11.5" fill="#71717A">> github.com/mvneves-dev</text><rect x="834" y="6" width="6" height="13" fill="#D4AF37" class="blink"/>
+    </g>
+  </g>
+  <rect x="1" y="1" width="898" height="228" rx="12" fill="none" stroke="#26262E" stroke-width="1.2"/>
+</svg>
