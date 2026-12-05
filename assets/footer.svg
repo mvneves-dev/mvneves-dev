@@ -1,15 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 84" width="100%" role="img" aria-label="Marcus V. Neves — NVX">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="136" viewBox="0 0 900 136" role="img" aria-label="Marcus Vinicius Neves — NVX Ecosystem">
   <defs>
-    <linearGradient id="fLine" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0" />
-      <stop offset="50%" stop-color="#D4AF37" stop-opacity="0.85" />
-      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0" />
-    </linearGradient>
-    <style>.m{font-family:'JetBrains Mono',monospace}.s{font-family:'Segoe UI',sans-serif}.b1{animation:e 1.4s ease-in-out infinite;transform-origin:center bottom}.b2{animation:e 1.4s ease-in-out .25s infinite;transform-origin:center bottom}.b3{animation:e 1.4s ease-in-out .5s infinite;transform-origin:center bottom}@keyframes e{0%,100%{transform:scaleY(.35);opacity:.45}50%{transform:scaleY(1);opacity:1}}</style>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#09090B"/><stop offset="100%" stop-color="#111116"/></linearGradient>
+    <linearGradient id="fWave1" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.35"/><stop offset="50%" stop-color="#22D3EE" stop-opacity="0.45"/><stop offset="100%" stop-color="#10B981" stop-opacity="0.35"/></linearGradient>
+    <linearGradient id="fWave2" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#10B981" stop-opacity="0.28"/><stop offset="50%" stop-color="#8B5CF6" stop-opacity="0.38"/><stop offset="100%" stop-color="#22D3EE" stop-opacity="0.28"/></linearGradient>
+    <linearGradient id="fSilver" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#9CA3AF"/><stop offset="50%" stop-color="#F5F5F5"/><stop offset="100%" stop-color="#C0C0C0"/></linearGradient>
+    <clipPath id="fClip"><rect x="1" y="1" width="898" height="134" rx="12"/></clipPath>
   </defs>
-  <rect x="1" y="1" width="898" height="82" rx="10" fill="#0A0A0C" stroke="#26262E" stroke-width="1" />
-  <rect x="150" y="1" width="600" height="1.5" fill="url(#fLine)" />
-  <g transform="translate(36,30)"><rect class="b1" x="0" y="0" width="3" height="22" rx="1.5" fill="#D4AF37" /><rect class="b2" x="7" y="0" width="3" height="22" rx="1.5" fill="#10B981" /><rect class="b3" x="14" y="0" width="3" height="22" rx="1.5" fill="#38BDF8" /></g>
-  <text x="450" y="38" text-anchor="middle" class="m" font-size="12.5" font-weight="700" fill="#F4F4F6" letter-spacing="2">MARCUS V. NEVES  ·  NVX</text>
-  <text x="450" y="59" text-anchor="middle" class="s" font-size="12" fill="#71717A">Construindo sistemas úteis, limpos e sustentáveis — Brasília, DF</text>
+  <g clip-path="url(#fClip)">
+    <rect width="900" height="136" fill="url(#fBg)"/>
+    <g opacity="0.9">
+      <path d="M 0 94 Q 150 64 300 94 T 600 94 T 900 94 T 1200 94 T 1500 94 T 1800 94 L 1800 136 L 0 136 Z" fill="url(#fWave1)">
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="-600 0" dur="8s" repeatCount="indefinite"/>
+      </path>
+      <path d="M 0 106 Q 150 128 300 106 T 600 106 T 900 106 T 1200 106 T 1500 106 T 1800 106 L 1800 136 L 0 136 Z" fill="url(#fWave2)">
+        <animateTransform attributeName="transform" type="translate" from="-600 0" to="0 0" dur="11s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <text x="450" y="42" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="14" font-weight="700" fill="url(#fSilver)" letter-spacing="3.5">MARCUS VINÍCIUS NEVES  ·  NVX ECOSYSTEM</text>
+    <text x="450" y="66" text-anchor="middle" font-family="Segoe UI,-apple-system,Roboto,sans-serif" font-size="13" fill="#A1A1AA">Building intelligent systems that connect technology, automation and business.</text>
+    <text x="450" y="89" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" fill="#22D3EE">Brasília, DF — Brazil  ·  mvneves.dev@gmail.com  ·  github.com/mvneves-dev</text>
+  </g>
+  <rect x="1" y="1" width="898" height="134" rx="12" fill="none" stroke="#27272A" stroke-width="1.2"/>
 </svg>
