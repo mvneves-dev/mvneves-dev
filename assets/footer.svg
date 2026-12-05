@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 84" width="100%" role="img" aria-label="Marcus V. Neves — NVX">
+  <defs>
+    <linearGradient id="fLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0" />
+      <stop offset="50%" stop-color="#D4AF37" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0" />
+    </linearGradient>
+    <style>.m{font-family:'JetBrains Mono',monospace}.s{font-family:'Segoe UI',sans-serif}.b1{animation:e 1.4s ease-in-out infinite;transform-origin:center bottom}.b2{animation:e 1.4s ease-in-out .25s infinite;transform-origin:center bottom}.b3{animation:e 1.4s ease-in-out .5s infinite;transform-origin:center bottom}@keyframes e{0%,100%{transform:scaleY(.35);opacity:.45}50%{transform:scaleY(1);opacity:1}}</style>
+  </defs>
+  <rect x="1" y="1" width="898" height="82" rx="10" fill="#0A0A0C" stroke="#26262E" stroke-width="1" />
+  <rect x="150" y="1" width="600" height="1.5" fill="url(#fLine)" />
+  <g transform="translate(36,30)"><rect class="b1" x="0" y="0" width="3" height="22" rx="1.5" fill="#D4AF37" /><rect class="b2" x="7" y="0" width="3" height="22" rx="1.5" fill="#10B981" /><rect class="b3" x="14" y="0" width="3" height="22" rx="1.5" fill="#38BDF8" /></g>
+  <text x="450" y="38" text-anchor="middle" class="m" font-size="12.5" font-weight="700" fill="#F4F4F6" letter-spacing="2">MARCUS V. NEVES  ·  NVX</text>
+  <text x="450" y="59" text-anchor="middle" class="s" font-size="12" fill="#71717A">Construindo sistemas úteis, limpos e sustentáveis — Brasília, DF</text>
+</svg>
